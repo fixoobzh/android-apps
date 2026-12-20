@@ -5,14 +5,14 @@
       "id": "image-viewer-56",
       "name": "Image viewer 56",
       "packageName": "fr.fx.lecteur",
-      "versionName": "1.8",
-      "versionCode": 9,
-      "releaseTag": "image-viewer-56-v1.8",
-      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.8/Image-viewer-56-v1.8.apk",
-      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.8",
+      "versionName": "1.9",
+      "versionCode": 10,
+      "releaseTag": "image-viewer-56-v1.9",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.9/Image-viewer-56-v1.9.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.9",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Correctif PDF lors des zooms et changements d'orientation. Vérification des mises à jour avec ouverture de la page de téléchargement."
+      "notes": "Correction du décalage des rendus PDF HD pendant les zooms et dézooms. Les tuiles HD restent réutilisables pendant les changements de zoom."
     }
   ]
 }
