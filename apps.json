@@ -5,14 +5,14 @@
       "id": "image-viewer-56",
       "name": "Image viewer 56",
       "packageName": "fr.fx.lecteur",
-      "versionName": "1.6",
-      "versionCode": 7,
-      "releaseTag": "image-viewer-56-v1.6",
-      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.6/Image-viewer-56-v1.6.apk",
-      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.6",
+      "versionName": "1.7",
+      "versionCode": 8,
+      "releaseTag": "image-viewer-56-v1.7",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.7/Image-viewer-56-v1.7.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.7",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Première version signée avec la clé de publication permanente. Désinstallation de la version 1.5 debug probablement nécessaire."
+      "notes": "Correctif du rendu PDF lors des zooms et changements d'orientation. Ajout de la vérification et installation des mises à jour depuis le menu."
     }
   ]
 }
