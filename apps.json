@@ -5,14 +5,14 @@
       "id": "image-viewer-56",
       "name": "Image viewer 56",
       "packageName": "fr.fx.lecteur",
-      "versionName": "1.16",
-      "versionCode": 17,
-      "releaseTag": "image-viewer-56-v1.16",
-      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.16/Image-viewer-56-v1.16.apk",
-      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.16",
+      "versionName": "1.17",
+      "versionCode": 18,
+      "releaseTag": "image-viewer-56-v1.17",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.17/Image-viewer-56-v1.17.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.17",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Sélection PDF persistante pendant zoom/dézoom et changements de dimensions. Miniatures de pages cliquables avec option afficher/masquer. Recherche de mot ou expression dans le document avec résultats par page et extraits. Correctifs de cache paysage et zoom HD conservés."
+      "notes": "Miniatures affichées par défaut avec flèche pour rabattre/déployer. Zone des miniatures protégée contre les gestes sur les pages sous-jacentes. Recherche PDF et sélection persistante pendant le zoom conservées."
     }
   ]
 }
