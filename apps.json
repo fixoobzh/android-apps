@@ -5,14 +5,14 @@
       "id": "image-viewer-56",
       "name": "Image viewer 56",
       "packageName": "fr.fx.lecteur",
-      "versionName": "1.11",
-      "versionCode": 12,
-      "releaseTag": "image-viewer-56-v1.11",
-      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.11/Image-viewer-56-v1.11.apk",
-      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.11",
+      "versionName": "1.12",
+      "versionCode": 13,
+      "releaseTag": "image-viewer-56-v1.12",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.12/Image-viewer-56-v1.12.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.12",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Désélection du texte PDF par appui en dehors de la sélection ou avec le bouton Retour. Conservation du zoom HD et de la sélection directe du texte PDF."
+      "notes": "Sélection du mot entier au toucher, poignées bleues agrandies et espacées, surlignage pleine hauteur. Désélection par appui extérieur et correctif de zoom HD conservés."
     }
   ]
 }
