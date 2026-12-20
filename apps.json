@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "image-viewer-56",
+      "name": "Image viewer 56",
+      "packageName": "fr.fx.lecteur",
+      "versionName": "1.5",
+      "versionCode": 6,
+      "releaseTag": null,
+      "downloadUrl": null,
+      "releaseUrl": null,
+      "minimumSupportedVersionCode": 1,
+      "mandatory": false,
+      "notes": "Initial catalogue entry. First signed public APK is pending."
+    }
+  ]
+}
