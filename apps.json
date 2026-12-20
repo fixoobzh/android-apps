@@ -25,7 +25,7 @@
       "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/cine56-v1.03",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Ajout d’une section dédiée aux vinyles, avec filtre et possibilité d’ajouter et modifier les entrées."
+      "notes": "Tokens TMDB et Discogs stockés chiffrés sur chaque appareil ; recherche Discogs et pochettes vinyles JPEG intégrées au catalogue JSON."
     }
   ]
 }
