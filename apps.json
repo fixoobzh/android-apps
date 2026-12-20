@@ -13,6 +13,19 @@
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
       "notes": "Miniatures affichées par défaut avec flèche pour rabattre/déployer. Zone des miniatures protégée contre les gestes sur les pages sous-jacentes. Recherche PDF et sélection persistante pendant le zoom conservées."
+    },
+    {
+      "id": "cine56",
+      "name": "Ciné 56",
+      "packageName": "fr.cine56.app",
+      "versionName": "1.00",
+      "versionCode": 102,
+      "releaseTag": "cine56-v1.00",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/cine56-v1.00/Cine-56-v1.00.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/cine56-v1.00",
+      "minimumSupportedVersionCode": 1,
+      "mandatory": false,
+      "notes": "Ajout d’une section dédiée aux vinyles, avec filtre et possibilité d’ajouter et modifier les entrées."
     }
   ]
 }
