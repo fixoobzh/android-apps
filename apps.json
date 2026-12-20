@@ -5,14 +5,14 @@
       "id": "image-viewer-56",
       "name": "Image viewer 56",
       "packageName": "fr.fx.lecteur",
-      "versionName": "1.14",
-      "versionCode": 15,
-      "releaseTag": "image-viewer-56-v1.14",
-      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.14/Image-viewer-56-v1.14.apk",
-      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.14",
+      "versionName": "1.15",
+      "versionCode": 16,
+      "releaseTag": "image-viewer-56-v1.15",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.15/Image-viewer-56-v1.15.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.15",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Reconstruction des espaces entre fragments PDFBox pour sélectionner le mot entier, poignées déplaçables dans les deux sens, surlignage en blocs continus par ligne. Correctif de zoom HD conservé."
+      "notes": "Correction du clignotement PDF en paysage par augmentation du cache mémoire et suppression du préchargement hors écran. Sélection PDF et correctif de zoom HD conservés."
     }
   ]
 }
