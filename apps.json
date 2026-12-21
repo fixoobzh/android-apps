@@ -18,14 +18,14 @@
       "id": "cine56",
       "name": "Ciné 56",
       "packageName": "fr.cine56.app",
-      "versionName": "1.14",
-      "versionCode": 116,
-      "releaseTag": "cine56-v1.14",
-      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/cine56-v1.14/Cine-56-v1.14.apk",
-      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/cine56-v1.14",
+      "versionName": "1.15",
+      "versionCode": 117,
+      "releaseTag": "cine56-v1.15",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/cine56-v1.15/Cine-56-v1.15.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/cine56-v1.15",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Recherche automatique selon le support : TMDB pour films et séries, Discogs pour vinyles ; catégories déduites des métadonnées."
+      "notes": "Recherche de pochettes adaptée au format : TMDB pour films et séries, Discogs pour vinyles, y compris dans la fenêtre de modification."
     }
   ]
 }
