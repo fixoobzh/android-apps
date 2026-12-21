@@ -5,14 +5,14 @@
       "id": "image-viewer-56",
       "name": "Image viewer 56",
       "packageName": "fr.fx.lecteur",
-      "versionName": "1.17",
-      "versionCode": 18,
-      "releaseTag": "image-viewer-56-v1.17",
-      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.17/Image-viewer-56-v1.17.apk",
-      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.17",
+      "versionName": "1.18",
+      "versionCode": 19,
+      "releaseTag": "image-viewer-56-v1.18",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.18/Image-viewer-56-v1.18.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.18",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Miniatures affichées par défaut avec flèche pour rabattre/déployer. Zone des miniatures protégée contre les gestes sur les pages sous-jacentes. Recherche PDF et sélection persistante pendant le zoom conservées."
+      "notes": "Ajout d'un filtre Android PDF dédié pour proposer Image viewer 56 à l'ouverture des fichiers PDF. Miniatures affichées par défaut avec flèche pour rabattre/déployer. Zone des miniatures protégée contre les gestes sur les pages sous-jacentes."
     },
     {
       "id": "cine56",
