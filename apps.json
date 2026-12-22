@@ -5,14 +5,14 @@
       "id": "image-viewer-56",
       "name": "Image viewer 56",
       "packageName": "fr.fx.lecteur",
-      "versionName": "1.20",
-      "versionCode": 21,
-      "releaseTag": "image-viewer-56-v1.20",
-      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.20/Image-viewer-56-v1.20.apk",
-      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.20",
+      "versionName": "1.21",
+      "versionCode": 22,
+      "releaseTag": "image-viewer-56-v1.21",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.21/Image-viewer-56-v1.21.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.21",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Correction du clignotement des pages PDF en paysage grâce à un cache dédié aux miniatures. Correction de la languette de réouverture des miniatures masquées. Filtre d'ouverture PDF conservé."
+      "notes": "Navigation PDF améliorée : balayage horizontal des miniatures, flèche de réouverture corrigée et accès direct à une page via le compteur."
     },
     {
       "id": "cine56",
