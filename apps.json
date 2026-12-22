@@ -5,14 +5,14 @@
       "id": "image-viewer-56",
       "name": "Image viewer 56",
       "packageName": "fr.fx.lecteur",
-      "versionName": "1.24",
-      "versionCode": 25,
-      "releaseTag": "image-viewer-56-v1.24",
-      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.24/Image-viewer-56-v1.24.apk",
-      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.24",
+      "versionName": "1.25",
+      "versionCode": 26,
+      "releaseTag": "image-viewer-56-v1.25",
+      "downloadUrl": "https://github.com/fixoobzh/android-apps/releases/download/image-viewer-56-v1.25/Image-viewer-56-v1.25.apk",
+      "releaseUrl": "https://github.com/fixoobzh/android-apps/releases/tag/image-viewer-56-v1.25",
       "minimumSupportedVersionCode": 1,
       "mandatory": false,
-      "notes": "Défilement des miniatures ajusté ; flèche de réduction à côté du compteur ; mises à jour téléchargeables depuis l’application ; partage direct des fichiers ouverts."
+      "notes": "Défilement des miniatures ajusté ; flèche de réduction à côté du compteur ; partage direct des fichiers ouverts ; lien vers les Releases et numéro de version dans le menu."
     },
     {
       "id": "cine56",
